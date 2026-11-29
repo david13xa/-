@@ -1813,46 +1813,44 @@ https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/JzK76KYN/ezgif-29d85b21c57120c9.png",HUAYI ZHONGWEN TAI
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qvtH70kd/8tv.png",8TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Logo_8TV_Malaysia.png",8TV
 https://cdn.qd.je/163189.php?id=8tv
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvBtzhwt/iqiyi-cn.png",IQIYI
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Iqiyi_Logo_Baru.png",IQIYI
 https://cdn.qd.je/163189.php?id=iqiyi
 https://cdn3.indevs.in/stream/live/iqiyi/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee
 http://50.7.233.114:8278/Qiyi/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/QtMc219C/ezgif-67f748fa720f0124.png",VIU TV
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/330px-ViuTV_logo.svg.png",VIU TV
 http://120.234.44.98:18180/TV00000000000000000037@HHZT
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SFv32nN/ezgif-637e2b371ea7fc4a.png",VIU TV6
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/330px-ViuTVsix-logo.svg.png",VIU TV6
 http://120.234.44.98:18180/TV00000000000000000084@HHZT
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XvvPnnyD/ezgif-8e0839300dd19533.png",HOY 76
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/zh/2/2b/HoYIBC_logo.png",HOY 76
 https://cdn.qd.je/163189.php?id=hoy76
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k4bf5GXn/ezgif-83fc8f707051bd36.png",HOY 77
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/zh/9/92/HOY_77_Logo.png",HOY 77
 https://cdn.qd.je/163189.php?id=hoy
 ##http://120.234.44.98:18180/TV00000000000000000036@HHZT
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/GtjPBsW7/ezgif-85ae654bda7ed08d.png",HOY 78
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/d/d4/HOY_78_Logo.png/250px-HOY_78_Logo.png",HOY 78
 https://cdn.qd.je/163189.php?id=hoy78
 ##http://120.234.44.98:18180/TV00000000000000000078@HHZT
 ##http://120.234.44.98:18180/TV00000000000000000088@HHZT
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4xNRMyvW/ezgif-3b456a7a704a1733.png",HOY 707
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/KjZrmzT4/ezgif-1a4f8cdd00f8d1e4.png",RTHK 31
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/RTHK31.png",RTHK 31
 http://120.234.44.98:18180/TV00000000000000000019@HHZT
 https://cdn.qd.je/163189.php?id=rthk31
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qRGyDT5w/ezgif-155ed288c6de3ed4.png",RTHK 32
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/RTHK32.png",RTHK 32
 http://120.234.44.98:18180/TV00000000000000000017@HHZT
 https://cdn.qd.je/163189.php?id=rthk32
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHDVyNX/ezgif-689a1028341497ea.png",RTHK 33
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/RTHK33.png",RTHK 33
 https://cdn.qd.je/163189.php?id=rthk33
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RZsHSKTh/ezgif-6b5d6473341db1a3.png",RTHK 35
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/RTHK35.png",RTHK 35
 http://120.234.44.98:18180/TV00000000000000000045@HHZT
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HW794H5q/TVB1.png",TVB1
@@ -1886,8 +1884,6 @@ http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/1/17/TVB_Xing_He_logo_2017.png/250px-TVB_Xing_He_logo_2017.png",TVB XING HE
 https://cdn.qd.je/163189.php?id=tvbxh
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nr7R42PB/tvb-hk-entertainment-news.png",TVB ENTERTAINMENT NEWS
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/b/ba/TVB_Classic_2026.png/250px-TVB_Classic_2026.png",TVB MILLENIUM CLASSIC
 https://cdn.qd.je/163189.php?id=tvbc
 
@@ -1896,15 +1892,6 @@ https://cdn.qd.je/163189.php?id=tvbd
 
 #EXTINF:-1 tvg-logo="https://images.ctfassets.net/8utyj17y1gom/38wF9Z9uxWPDdGx98c8dRR/54ced3182e9177154bccb83cec60b254/500-400-TVB-Vietnam.png",TVB VIETNAM
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist480p.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rp32hRcC/ezgif-441a881fbdca1faa.png",ASIAN ACTION CHANNEL
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqY71R08/ezgif-4320b3d492056d4b.png",MYTV SUPER FREE
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqY71R08/ezgif-4320b3d492056d4b.png",MYTV SUPER OPERA
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqY71R08/ezgif-4320b3d492056d4b.png",MYTV SUPER GOLD & JADE
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqY71R08/ezgif-4320b3d492056d4b.png",MYTV SUPER CHINESE DRAMA
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqY71R08/ezgif-4320b3d492056d4b.png",MYTV SUPER ASIA THEATER
-##http://103.172.187.30:12000/stream/mytv/null-11/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1cS8p2H/ezgif-5a0417384e4e475a.png",MYTV SUPER 18
 
@@ -1966,19 +1953,19 @@ http://124.244.129.167:7003/1.ts
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wBSm4RYq/ezgif-61f756dfa6ed78f3.png",JACKIE CHAN MOVIES
-http://74.91.26.218:82/live/vlcl.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbcl
+##http://74.91.26.218:82/live/vlcl.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbcl
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2f/Andy_Lau%27s_autograph.png",ANDY LAU MOVIES
-http://74.91.26.218:82/live/vlldh.m3u8
+##http://74.91.26.218:82/live/vlldh.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/76KyY0P6/ezgif-6fa11a4b80e7d104.png",CHOW YUN-FAT MOVIES
-http://74.91.26.218:82/live/vlzrf.m3u8
-http://107.150.60.122/live/lbzrf.m3u8
+##http://74.91.26.218:82/live/vlzrf.m3u8
+##http://107.150.60.122/live/lbzrf.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.squarespace-cdn.com/content/v1/5d55a51a548d440001798de9/1565993570270-7YB9A4SRDXPT6ADENZAW/chowlogoYellow.png",STEPHEN CHOW MOVIES
-http://74.91.26.218:82/live/vlzxc.m3u8
-http://107.150.60.122/live/lbzxc.m3u8
+##http://74.91.26.218:82/live/vlzxc.m3u8
+##http://107.150.60.122/live/lbzxc.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xdZ2NLwn/ezgif-85df2d66ed089713.png",LOUIS KOO MOVIES
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNg42Qbj/ezgif-809332e5f6f82bcd.png",JET LI MOVIES
@@ -2039,7 +2026,7 @@ http://167.88.62.43:64018/0.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C1myNmN2/ezgif-7ed65b2c8955ee5e.png",FASHION SPORTS X
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7ZPvhyYh/ezgif-60242c4e833a7d03.png",ROLLOR
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/八大第1台.png",GTV 1
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/GTV_One_logo_2018_01.png",GTV 1
 http://125.227.210.55:1085/VideoInput/play.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qMbq3VX5/ezgif-85a6a9c3bc520308.png",GTV COMPREHENSIVE
@@ -2147,7 +2134,7 @@ http://50.7.233.114:8278/tvbs/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gj9PqZ5Y/ezgif-8f2c1abf06b08a7b.png",ELTA LIFESTYLE TRAVEL
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3JVD5d8W/ezgif-6dd576229d278588.png",ELTA DRAMA
 
-#EXTINF:-1 tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/103.png",ELTA VARIETY
+#EXTINF:-1 tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@61@1573.ng",ELTA VARIETY
 http://50.7.233.114:8278/eltadrama_twn/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/101_a4004c6c910cbec6345fa2015981ebd7.png",ELTA SPORT 1
@@ -2285,10 +2272,10 @@ http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/7/77/VideoLand_logo.svg/1280px-VideoLand_logo.svg.png",VIDEOLAND ENTERTAINMENT
 http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/DAZN1.png",DAZN 1 TAIWAN
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/330px-DAZN_1.svg.png",DAZN 1 TAIWAN
 http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/DAZN2.png",DAZN 2 TAIWAN
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/DAZN_2.svg/330px-DAZN_2.svg.png",DAZN 2 TAIWAN
 http://50.7.233.114:8278/dazn2_twn/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/美食星球.png",GOURMET PLANET
@@ -2410,15 +2397,15 @@ http://136.239.159.20:6610/001/2/ch00000090990000001196/manifest.mpd?AuthInfo=v8
 
 =================================================================================================================================
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k5QgHPR8/phoenix-infonews.png",PHOENIX INFONEWS
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/凤凰资讯.png",PHOENIX INFONEWS
 http://120.234.44.98:18180/TV00000000000000000009@HHZT
 http://173.208.234.146/live/fhzx.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CMPLXNdT/phoenix-cn.png",PHOENIX CHINESE
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/凤凰中文.png",PHOENIX CHINESE
 http://120.234.44.98:18180/TV00000000000000000008@HHZT
 http://173.208.234.146/live/fhzw.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mgMLcWjH/phoenix-hong-kong-hk.png",PHOENIX HONGKONG
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/凤凰香港.png",PHOENIX HONGKONG
 http://120.234.44.98:18180/TV00000000000000000024@HHZT
 http://173.208.234.146/live/fhxg.m3u8
 
@@ -2432,88 +2419,97 @@ http://173.208.234.146/live/fhxg.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/东方卫视.png",DRAGON TV INTERNATIONAL
 ##http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
-http://173.208.212.130:8181/720p/dfws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
+##http://173.208.212.130:8181/720p/dfws.m3u8
 ##http://204.12.221.218:8181/3m1080p/dfws.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/东方卫视.png",DRAGON TV BESTV
 http://bp-resource-dfl.bestv.cn/155/1/video.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kG3BVbDR/ezgif-294ae5caca3132e1.png",DRAGON TV 4K
-http://192.187.124.34:81/live/dfws4k.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fLYH66Wv/resize-m-lfit-w-400-limit-1.png",DRAGON TV 4K
+##http://192.187.124.34:81/live/dfws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfws4k
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kG3BVbDR/ezgif-294ae5caca3132e1.png",DRAGON TV 4K BESTV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fLYH66Wv/resize-m-lfit-w-400-limit-1.png",DRAGON TV 4K BESTV
 https://bp-resource-dfl.bestv.cn/148/1/video.m3u8
 ##https://bp-resource-dfl.bestv.cn/148/2/video.m3u8
 ##https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南卫视.png",HUNAN TV
 ##http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
-http://173.208.212.130:8181/720p/hnws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
+##http://173.208.212.130:8181/720p/hnws.m3u8
 ##http://204.12.221.218:8181/3m1080p/hnws.m3u8
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南卫视.png",HUNAN TV 4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-http://192.187.124.34:81/live/hnws4k.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4d16vZNt/resize-m-lfit-limit-1-h-700.png",HUNAN TV 4K
+##http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+##http://192.187.124.34:81/live/hnws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnws4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南经视.png",HUNAN ECONOMIC TV
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjs
-http://192.187.124.34:81/live/hnjsa.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjs
+##http://192.187.124.34:81/live/hnjsa.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南爱晚.png",HUNAN ELDERLY
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hngg
-http://192.187.124.34:81/live/hngga.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hngg
+##http://192.187.124.34:81/live/hngga.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南国际.png",HUNAN TV INTERNATIONAL
-http://192.187.124.34:81/live/hngj.m3u8
+##http://192.187.124.34:81/live/hngj.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hngj
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南都市.png",HUNAN CITY
-http://192.187.124.34:81/live/hndsa.m3u8
+##http://192.187.124.34:81/live/hndsa.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnds
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南电影.png",HUNAN MOVIES
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hndy
-http://192.187.124.34:81/live/hndya.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hndy
+##http://192.187.124.34:81/live/hndya.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南娱乐.png",HUNAN ENTERTAINMENT
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyl
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyl
 ##http://107.150.60.122/live/hnyl.m3u8
-http://192.187.124.34:81/live/hnyla.m3u8
+##http://192.187.124.34:81/live/hnyla.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南电视剧.png",HUNAN TV SERIES
-http://192.187.124.34:81/live/hndsja.m3u8
+##http://192.187.124.34:81/live/hndsja.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hndsj
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/金鹰纪实.png",GOLDEN EAGLE DOCUMENTARY
-http://192.187.124.34:81/live/hnjyjsa.m3u8
+##http://192.187.124.34:81/live/hnjyjsa.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjyjs
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/湖南卫视.png",HUNAN TV GUIDE
-http://192.187.124.34:81/live/hnda.m3u8
+##http://192.187.124.34:81/live/hnda.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnda
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/hh/happy-fishing-cn.png",HAPPY FISHING
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/cc/channel-tea-cn.png",CHANNEL TEA
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/江苏卫视.png",JIANGSU SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
-http://173.208.212.130:8181/720p/jsws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+##http://173.208.212.130:8181/720p/jsws.m3u8
 ##http://204.12.221.218:8181/3m1080p/jsws.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qMMDcZzh/ezgif-59b6201171057f74.png",JIANGSU SATELLITE TV 4K
-http://192.187.124.34:81/live/jsws4k.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9MHbtJPy/resize-m-lfit-limit-1-h-700.png",JIANGSU SATELLITE TV 4K
+##http://192.187.124.34:81/live/jsws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws4k
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WbYdxXhW/ezgif-3f756821efec15b5.png",JIANGSU SPORTS & LEISURE
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/jj/jiangsu-tv-international-cn.png",JIANGSU TV INTERNATIONAL
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2rGv0ct/youman-cartoon-channel-cn.png",YOU MAN CARTOON CHANNEL
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/优漫卡通.png",YOU MAN CARTOON CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/ymkt.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ymkt
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/河北卫视.png",HEBEI TV
-http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
+##http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
 ##http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 ##http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 ##http://173.208.212.130:8181/720p/hews.m3u8
 ##http://204.12.221.218:8181/3m1080p/hews.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/河北经济.png",HEBEI ECONOMIC LIFE
 http://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893427200&k=ad907331c90d847d7e7ae51764d8a09a            
@@ -2540,22 +2536,26 @@ http://tv.pull.hebtv.com/jishi/sanjiagouwu.m3u8?t=1893427200&k=6bd4aeba4f185e491
 https://event.pull.hebtv.com:443/live/live101.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/求索纪录.png",QIUSUO DOCUMENTARY
-http://192.187.124.34:81/live/qsjl.m3u8
+##http://192.187.124.34:81/live/qsjl.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qsjl
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/求索科学.png",QIUSUO SCIENCE
-http://192.187.124.34:81/live/qskx.m3u8
+##http://192.187.124.34:81/live/qskx.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qskx
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/求索动物.png",QIUSUO ANIMAL
-http://192.187.124.34:81/live/qsdw.m3u8
+##http://192.187.124.34:81/live/qsdw.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qsdw
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/求索生活.png",QIUSUO LIFE
-http://192.187.124.34:81/live/qssh.m3u8
+##http://192.187.124.34:81/live/qssh.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qssh
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/浙江卫视.png",ZHEJIANG SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
-http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
-http://173.208.212.130:8181/720p/zjws.m3u8
+##http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+##http://173.208.212.130:8181/720p/zjws.m3u8
 ##http://204.12.221.218:8181/3m1080p/zjws.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/浙江钱江都市.png",ZHEJIANG QIANJIANG CHANNEL
@@ -2567,10 +2567,11 @@ http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/浙江教科影视.png",ZHEJIANG EDUCATIONAL SCIENCE & PLAY
 http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MHPKNQWJ/ezgif-7dada379ec06f91c.png",ZHEJIANG TV 4K 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnRdrdQk/resize-m-lfit-limit-1-h-700.png",ZHEJIANG TV 4K 
 ##EXTVLCOPT:http-user-agent=aliplayer
 ##http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-http://192.187.124.34:81/live/zjws4k.m3u8
+##http://192.187.124.34:81/live/zjws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjws4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/浙江民生休闲.png",ZHEJIANG PEOPLE'S LIVELIHOOD & LEISURE 
 http://ali-xwl.cztv.com/live/channel06720Plxw.m3u8
@@ -2591,34 +2592,39 @@ http://ali-xwl.cztv.com/live/channel11720Plxw.m3u8
 http://ali-xwl.cztv.com/live/channel12720Plxw.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/睛彩广场舞.png",BSPORT JINGCAI SQUARE DANCE 
-http://192.187.124.34:81/live/jcgcw.m3u8
+##http://192.187.124.34:81/live/jcgcw.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcgcw
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/睛彩竞技.png",BSPORT JINGCAI COMPETITION
-http://192.187.124.34:81/live/jcjj.m3u8
+##http://192.187.124.34:81/live/jcjj.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcjj
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/睛彩青少.png",BSPORT JINGCAI YOUTH
-http://192.187.124.34:81/live/jcqs.m3u8
+##http://192.187.124.34:81/live/jcqs.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcqs
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/睛彩篮球.png",BSPORT JINGCAI BASKETBALL
-http://192.187.124.34:81/live/jclq.m3u8
+##http://192.187.124.34:81/live/jclq.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jclq
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/安徽卫视.png",ANHUI SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
-http://173.208.212.130:8181/720p/ahws.m3u8
+##http://173.208.212.130:8181/720p/ahws.m3u8
 ##http://204.12.221.218:8181/3m1080p/ahws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京卫视.png",BEIJING SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
-http://107.150.60.122/live/bjwshd.m3u8 
-http://173.208.212.130:8181/720p/bjws.m3u8
+##http://107.150.60.122/live/bjwshd.m3u8 
+##http://173.208.212.130:8181/720p/bjws.m3u8
 ##http://204.12.221.218:8181/3m1080p/bjws.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/卡酷少儿.png",BRTV KAKU
 ##http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub
-http://107.150.60.122/live/btvkk.m3u8
+##http://107.150.60.122/live/btvkk.m3u8
 ##http://114.242.62.109:888/hls/26/index.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京文艺.png",BRTV LITERATURE
 ##http://114.242.62.109:888/hls/18/index.m3u8
@@ -2626,8 +2632,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京纪实科教.png",BRTV DOCUMENTARY SCIENCE & EDUCATION
 ##http://38.75.136.137:98/gslb/dsdqpub/btv3.m3u8?auth=testpub
-http://107.150.60.122/live/btv3.m3u8 
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv3
+##http://107.150.60.122/live/btv3.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv3
 ##http://114.242.62.109:888/hls/19/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京影视.png",BRTV FILMS
@@ -2639,8 +2645,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv4
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京体育休闲.png",BRTV SPORTS LEISURE
-http://114.242.62.109:888/hls/22/index.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
+##http://114.242.62.109:888/hls/22/index.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京生活.png",BRTV ILIFE
 ##http://114.242.62.109:888/hls/23/index.m3u8
@@ -2652,26 +2658,29 @@ http://114.242.62.109:888/hls/25/index.m3u8
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/北京国际.png",BRTV INTERNATIONAL
 http://114.242.62.109:888/hls/27/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/深圳卫视.png",SHENZEN SATELLITE TV
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/深圳卫视.png",SHENZHEN SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
-http://173.208.212.130:8181/720p/szws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+##http://173.208.212.130:8181/720p/szws.m3u8
 ##http://204.12.221.218:8181/3m1080p/szws.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/j521vwkG/ezgif-75b88e25b66e6c50.png",SHENZEN TV 4K
-http://192.187.124.34:81/live/szws4k.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGSf94L9/resize-m-lfit-limit-1-h-700.png",SHENZHEN TV 4K
+##http://192.187.124.34:81/live/szws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szws4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/山东卫视.png",SHANDONG TV
 ##http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
 ##http://204.12.221.218:8181/3m1080p/sdws.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
 
-#EXTINF:-1 tvg-logo="https://logo.catvod.com/山东卫视.png",SHANDONG TV 4K
-http://192.187.124.34:81/live/sdws4k.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MG3MzTTN/resize-m-lfit-limit-1-h-700.png",SHANDONG TV 4K
+##http://192.187.124.34:81/live/sdws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdws4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/山东卫视.png",SHANDONG SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
-http://173.208.212.130:8181/720p/sdws.m3u8
+##http://173.208.212.130:8181/720p/sdws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/shandong-education-tv-cn.png",SHANDONG EDUCATION TV
 
@@ -2684,80 +2693,85 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
 ##http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
 ##http://204.12.221.218:8181/3m1080p/scws.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
-http://167.88.62.43:64019/0.ts
+##http://167.88.62.43:64019/0.ts
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/四川卫视.png",SICHUAN TV 4K
-http://192.187.124.34:81/live/scws4k.m3u8
+##http://192.187.124.34:81/live/scws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scws4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/青海卫视.png",QINGHAI TV
 ##http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
-http://107.150.60.122/live/qhws.m3u8 
+##http://107.150.60.122/live/qhws.m3u8 
 ##http://204.12.221.218:8181/3m1080p/qhws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/西藏卫视.png",XIZANG TV CHINESE
-http://107.150.60.122/live/xzws.m3u8 
+##http://107.150.60.122/live/xzws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广东卫视.png",GUANGDONG SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
-http://173.208.212.130:8181/720p/gdws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
+##http://173.208.212.130:8181/720p/gdws.m3u8
 ##http://204.12.221.218:8181/3m1080p/gdws.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wjJ3smz8/ezgif-4ba9090f68ef66fc.png",GUANGDONG 4K ULTRA HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rsjLLdyR/ezgif-793565729ab00a75.png",GUANGDONG 4K ULTRA HD
 ##http://38.75.136.137:98/gslb/dsdqpub/gdtvs3.m3u8?auth=testpub
-http://192.187.124.34:81/live/gdws4k.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdws4k
+##http://192.187.124.34:81/live/gdws4k.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdws4k
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/zz/zhujiang-tv-cn.png",GUANGDONG PEARL RIVER
-http://107.150.60.122/live/gdzj.m3u8
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/广东珠江.png",GUANGDONG PEARL RIVER
+##http://107.150.60.122/live/gdzj.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广东体育.png",GUANGDONG SPORTS
-http://107.150.60.122/live/gdty.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
-http://167.88.62.43:64013/0.ts
+##http://107.150.60.122/live/gdty.m3u8
+##http://167.88.62.43:64013/0.ts
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广东新闻.png",GUANGDONG NEWS
 ##http://38.75.136.137:98/gslb/dsdqpub/gdxwa.m3u8?auth=testpub
-http://107.150.60.122/live/gdxw.m3u8
+##http://107.150.60.122/live/gdxw.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdxw
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-film-and-tv-cn.png",GUANGDONG FILM & TV
-http://115.29.208.41:34567/gd.php?id=53
+##http://115.29.208.41:34567/gd.php?id=53
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-greater-bay-area-satellite-tv-cn.png",GUANGDONG GREATER BAY AREA SATELLITE TV
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/大湾区卫视.png",GUANGDONG GREATER BAY AREA SATELLITE TV
 ##http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
-http://107.150.60.122/live/nfws.m3u8 
+##http://107.150.60.122/live/nfws.m3u8 
 ##http://204.12.221.218:8181/3m1080p/nfws.m3u8
-http://167.88.62.43:64011/0.ts
+##http://167.88.62.43:64011/0.ts
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-greater-bay-area-satellite-tv-cn.png",GUANGDONG GREATER BAY AREA TV OVERSEAS
 ##http://38.75.136.137:98/gslb/dsdqpub/gdgj.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdjg
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-mobile-cn.png",GUANGDONG MOBILE
 ##http://38.75.136.137:98/gslb/dsdqpub/gdyd.m3u8?auth=testpub
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdyd
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-children-cn.png",GUANGDONG CHILDREN
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T3mCyzm9/resize-m-lfit-limit-1-h-700.png",GUANGDONG CHILDREN
 ##http://38.75.136.137:98/gslb/dsdqpub/gdtvs5.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdtvs5
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/jj/jiajia-cartoon-cn.png",JIAJIA CARTOON
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/嘉佳卡通.png",JIAJIA CARTOON
 ##http://38.75.136.137:98/gslb/dsdqpub/gdjjkt.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdjjkt
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-peoples-livelihood-cn.png",GUANGDONG PEOPLE'S LIVELIHOOD
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangdong-lingnan-opera-cn.png",GUANGDONG LINGNAN OPERA
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXCp1XK4/ezgif-3cd1f23cdeed6969.png",GUANGDONG TV 4K
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/黑龙江卫视.png",HEILONGJIANG TV
 ##http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
 ##http://204.12.221.218:8181/3m1080p/hljws.m3u8
-http://167.88.62.43:64014/0.ts
+##http://167.88.62.43:64014/0.ts
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/河南卫视.png",HENAN TV
 ##http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
-http://173.208.212.130:8181/720p/haws.m3u8
+##http://173.208.212.130:8181/720p/haws.m3u8
 ##http://204.12.221.218:8181/3m1080p/haws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/厦门卫视.png",XIAMEN STAR TV
 ##http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
@@ -2766,8 +2780,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/吉林卫视.png",JILIN TV SATELLITE
 ##http://38.75.136.137:98/gslb/dsdqpb/jlwshd.m3u8?auth=testpub
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
-http://107.150.60.122/live/jlwshd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
+##http://107.150.60.122/live/jlwshd.m3u8
 ##http://204.12.221.218:8181/3m1080p/jlws.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PqvfYqs5/ezgif-1c4a9adefab6276d.png",JILIN CITY CHANNEL
@@ -2776,30 +2790,31 @@ http://107.150.60.122/live/jlwshd.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/天津卫视.png",TIANJIN TV
 ##http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
-http://173.208.212.130:8181/720p/tjws.m3u8
+##http://173.208.212.130:8181/720p/tjws.m3u8
 ##http://204.12.221.218:8181/3m1080p/tjws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/02PKPhfW/ezgif-7c1f8aa390ad2d81.png",TIANJIN TV 1 NEWS
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津新闻.png",TIANJIN TV 1 NEWS
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv1.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv1
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjbgsDYQ/ezgif-1418ba280e2ea7ce.png",TIANJIN TV 2 ART
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津文艺.png",TIANJIN TV 2 LITERATURE ART
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv2.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv2
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/zDt4rHK4/ezgif-123b4e0aea40864c.png",TIANJIN TV 3 DRAMA
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津影视.png",TIANJIN TV 3 MOVIES & TELEVISION
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv3.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv3
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dQgPCT3f/ezgif-1be8fe51cb8f9fdc.png",TIANJIN TV 4 CITY
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津都市.png",TIANJIN TV 4 CITY
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv4.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv4
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3r4z3J1F/ezgif-1edfb3794b4a36f7.png",TIANJIN TV 5 SPORTS
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津体育.png",TIANJIN TV 5 SPORTS
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/hG8Py1zS/ezgif-18b9972a320fbfd4.png",TIANJIN TV 6 SCIENCE AND EDUCATION
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/天津科教.png",TIANJIN TV 6 SCIENCE EDUCATION
 ##http://38.75.136.137:98/gslb/dsdqpub/tjtv6.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv6
 
@@ -2845,26 +2860,33 @@ http://192.187.124.34:81/live/hsyzyy.m3u8
 http://192.187.124.34:81/live/ihotayx.m3u8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/江西卫视.png",JIANGXI SATELLITE TV
-http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+##http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 ##http://204.12.221.218:8181/3m1080p/jxws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Z5BhPR8t/ezgif-34b95304da95521e.png",JIANGXI 2 CITY
-http://107.150.60.122/live/jxtv2.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/0/06/JXTV2_%E9%83%BD%E5%B8%82_logo.png/revision/latest/scale-to-width-down/1356?cb=20240520125735&path-prefix=vi",JIANGXI 2 CITY
+##http://107.150.60.122/live/jxtv2.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv2
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HndpBgpR/ezgif-3799ca401e386378.png",JIANGXI 3 ECONOMY & LIFE
-http://107.150.60.122/live/jxtv3.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9a/JXTV3_%E7%BB%8F%E6%B5%8E%E2%80%A2%E7%94%9F%E6%B4%BB_logo.png/revision/latest/scale-to-width-down/1630?cb=20240520135026&path-prefix=vi",JIANGXI 3 ECONOMY & LIFE
+##http://107.150.60.122/live/jxtv3.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv3
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FKh5MZtY/ezgif-3378a764061f4913.png",JIANGXI 5 PUBLIC & AGRICULTURE
-http://107.150.60.122/live/jxtv5.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/c/c0/JXTV5_%E5%85%AC%E5%85%B1%E2%80%A2%E5%86%9C%E4%B8%9A_logo.png/revision/latest?cb=20240521133156&path-prefix=vi",JIANGXI 5 PUBLIC & AGRICULTURE
+##http://107.150.60.122/live/jxtv5.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv5
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SxMG7hSk/ezgif-808ae9631feab7fe.png",JIANGXI 6 KIDS
-http://107.150.60.122/live/jxtv6.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/ad/JXTV6_%E5%B0%91%E5%84%BF_logo.png/revision/latest?cb=20240522135955&path-prefix=vi",JIANGXI 6 KIDS
+##http://107.150.60.122/live/jxtv6.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv6
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1RF6jHxq/ezgif-83b6ffe3129b83bb.png",JIANGXI 7 NEWS
-http://107.150.60.122/live/jxtv7.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9e/JXTV7_%E6%96%B0%E9%97%BB_logo.png/revision/latest?cb=20240522140028&path-prefix=vi",JIANGXI 7 NEWS
+##http://107.150.60.122/live/jxtv7.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv7
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7gZMsmy/ezgif-3000092eda78d78e.png",JIANGXI 8 MOBILE TV
-http://107.150.60.122/live/jxtv8.m3u8 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/6/61/JXTV8_%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86_logo.png/revision/latest?cb=20240522140056&path-prefix=vi",JIANGXI 8 MOBILE TV
+##http://107.150.60.122/live/jxtv8.m3u8 
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv8
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/山西卫视.png",SHANXI TV SATELLITE
 ##http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
@@ -2881,7 +2903,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 ##http://204.12.221.218:8181/3m1080p/gzws.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/tt/tianyuan-go-cn.png",TIANYUAN GO
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7hYLFr19/ezgif-772c1560b4d8a675.png",TIANYUAN GO
 ##http://38.75.136.137:98/gslb/dsdqpub/gztywq.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gztywq
 
@@ -2923,7 +2945,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
 ##http://204.12.221.218:8181/3m1080p/btws.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guoxue-channel-cn.png",GOUXUE CHANNEL
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/国学频道.png",GOUXUE CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxpd.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxpd
 
@@ -2938,8 +2960,9 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shylhd
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/shanghai-sports-cn.png",SHANGHAI SPORTS
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/06XcKxnH/ezgif-1a8a2f3c2b26721c.png",JINGBAO SPORTS
-http://173.208.212.130:8181/1080p/jbty.m3u8
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/劲爆体育.png",JINGBAO SPORTS
+##http://173.208.212.130:8181/1080p/jbty.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jbtyhd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广西卫视.png",GUANGXI SATELLITE TV
 ##http://23.237.228.134/live6/guangxi.m3u8
@@ -2951,36 +2974,39 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangxi-international-channel-cn.png",GUANGXI INTERNATIONAL CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
-http://107.150.60.122/live/gxgj.m3u8
+##http://107.150.60.122/live/gxgj.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广西新闻.png",GUANGXI NEWS CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
-http://107.150.60.122/live/gxxw.m3u8
+##http://107.150.60.122/live/gxxw.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/广西都市.png",GUANGXI URBAN CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxds.m3u8?auth=testpub
-http://107.150.60.122/live/gxds.m3u8
+##http://107.150.60.122/live/gxds.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxds
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangxi-mobile-channel-cn.png",GUANGXI MOBILE CHANNEL
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g29CrFr0/ezgif-471db9f89adca37f.png",GUANGXI MOBILE CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxyd.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxyd
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangxi-variety-travel-channel-cn.png",GUANGXI VARIETY TRAVEL CHANNEL
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/广西综艺旅游.png",GUANGXI VARIETY TRAVEL CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/gxzy.m3u8?auth=testpub
-http://107.150.60.122/live/gxzy.m3u8
+##http://107.150.60.122/live/gxzy.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxzy
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/gg/guangxi-movie-channel-cn.png",GUANGXI MOVIE CHANNEL
-http://107.150.60.122/live/gxys.m3u8
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/广西影视.png",GUANGXI MOVIE CHANNEL
+##http://107.150.60.122/live/gxys.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxys
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/QCJrc1mF/ezgif-85783bed035ffb50.png",GUANGZHOU TV COMPREHENSIVE
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NJ5ts1h/resize-m-lfit-limit-1-h-700.png",GUANGZHOU TV
 http://tencentplaygsm.gztv.com/live/zonghes.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3NmXKChC/ezgif-824de648f817970c.png",GUANGZHOU TV NEWS
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/广州南国都市.png",GUANGZHOU SOUTHERN CITY
 ##http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
 ##https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
 https://cdn.qd.je/163189.php?id=ngds
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dthm94yY/ezgif-5d595dadc2a2c3b8.png",GUANGZHOU TV SOUTHERN CITY
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/三沙卫视.png",SANSHA TV
 ##http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
@@ -2995,7 +3021,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fujian-straits-tv-cn.png",FUJIAN STRAITS TV
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/海南卫视.png",HAINAN SATELLITE TV
-http://207.56.13.146:81/cdnlive/lyws.m3u8
+##http://207.56.13.146:81/cdnlive/lyws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lywshd
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRDhmNHF/ezgif-6d881f9f3dd853dc.png",HAINAN NEWS
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Vv6YrCqd/ezgif-6e64f639610318eb.png",HAINAN FREE TRADE ZONE
@@ -3019,8 +3046,8 @@ http://69.30.245.50/live/chcdz.m3u8
 ##https://play-drm.aliiptv.com/live/chcaction.m3u8?verify=1790055452-haArVMy-u2TjqtYlNJvEDtpMqHvF34zLmOlF7_VgBCU
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/重温经典.png",CHONGWEN JINGDIAN
-http://173.208.212.130:8181/720p/cwjd.m3u8
-##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd
+##http://173.208.212.130:8181/720p/cwjd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/CCTV1.png",CCTV 1
 ##http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
@@ -3062,7 +3089,8 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/CCTV4K.png",CCTV 4K
 ##http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 ##http://173.208.212.130:8181/720p/cctv4k.m3u8
-http://192.187.124.34:81/live/cctv4ka.m3u8
+##http://192.187.124.34:81/live/cctv4ka.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/CCTV5.png",CCTV 5
 ##http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
@@ -3263,7 +3291,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
 
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/老故事.png",CND FILM OLD STORY CHANNEL
 ##http://38.75.136.137:98/gslb/dsdqpub/lgs.m3u8?auth=testpub
-http://107.150.60.122/live/lgs.m3u8
+##http://107.150.60.122/live/lgs.m3u8
 ##http://47.97.252.137:8088/daili/lgs.m3u8?line=0
 ##http://47.97.252.137:8088/daili/lgs.m3u8?line=1
 ##http://47.97.252.137:8088/daili/lgs.m3u8?line=2
@@ -3306,15 +3334,15 @@ https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/CGTN纪录.png",CGTN DOCUMENTARY
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1Rn7LcTg/ezgif-8cb9114736a814dd.png",CGTN DISCOVERING CHINA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nVmbxhcg/wr2b-La-A.png",CGTN DISCOVERING CHINA
 ##https://amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtndiscoveringchina-distrotvus/playlist.m3u8
 https://ml-pull-hwc.myco.io/CGTN/hls/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/j5KqGSqJ/ezgif-8a04ff21d0c5dc0a.png",CGTN CHINA TRAVEL
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L5tb1hJF/CGTN-China-travel-CG-a08076b0.png",CGTN CHINA TRAVEL
 ##https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
 https://ml-pull-hwc.myco.io/CGTN5/hls/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/YqJtk95q/cgtn-global-biz.png",CGTN GLOBAL BIZ
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sDnJ0pCy/ezgif-4f3679e92ec2269c.png",CGTN GLOBAL BIZ
 ##https://amg01314-amg01314c6-distrotv-us-10220.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnglobalbiz-distrotvus/playlist.m3u8
 https://ml-pull-hwc.myco.io/CGTN6/hls/index.m3u8
 
@@ -3322,19 +3350,19 @@ https://ml-pull-hwc.myco.io/CGTN6/hls/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1vT6HYC/ezgif-36e56400cbbcf698.png",NEW TV FINANCE
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L6RmQ7WK/ezgif-3197095757090223.png",NEW TV VARIETY
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTM8hJ9g/cetv-1-cn.png",CETV 1
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/CETV1.png",CETV 1
 ##http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/6pttTSQ3/cetv-2-cn.png",CETV 2
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/CETV2.png",CETV 2
 ##http://38.75.136.137:98/gslb/dsdqpub/cetv2.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv2
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pXcRKym4/cetv-3-cn.png",CETV 3
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/CETV3.png",CETV 3
 ##http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv3
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pV52Sz7R/cetv-4-cn.png",CETV 4
+#EXTINF:-1 tvg-logo="https://logo.catvod.com/CETV4.png",CETV 4
 ##http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv4
 
@@ -3658,14 +3686,14 @@ https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Z5ZVPbd8/ezgif-3c9c5e534eee0ab7.png",BBC AMERICA
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/r0sL1nq2/ezgif-2e0672316381fcc3.png",ROCK ENTERTAINMENT
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/02HBJgQ3/ezgif-4b2901de4760d1ea.png",ROCK ENTERTAINMENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=92
 ##https://d2tjypxxy769fn.cloudfront.net/out/v1/4cae4723d4d54a7fb71020bd7939a202/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/r0sL1nq2/ezgif-2e0672316381fcc3.png",ROCK ENTERTAINMENT
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/02HBJgQ3/ezgif-4b2901de4760d1ea.png",ROCK ENTERTAINMENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/rockent/index.m3u8
@@ -5958,7 +5986,6 @@ https://cdn2.invivo.bg/codehealth_test/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jqwL4W58/ezgif-4dd8e94a12776ab8.png",LUXE.TV
 
 =================================================================================================================================
-
 
 
 #EXTM3U billed-msg="好好利用这份播放列表"
