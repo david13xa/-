@@ -65,6 +65,12 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
 ##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://vidio.dopaminetv.my.id/vidio/205/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -85,6 +91,7 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 ##http://202.150.165.66:8088/play/a00f/index.m3u8
 ##http://202.150.165.66:8088/play/809-Indosiar/index.m3u8
 ##http://202.150.165.66:8088/play/a002/index.m3u8
+https://siger-1.streams.my.id/indosiar/ngising.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -98,6 +105,7 @@ http://cdn.nng.cloudns.us/live/m3u8/id/d4ff175b1e2d419.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mr5QpD3T/ezgif-1-5b5ec93378.png",MOJI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
+https://siger-1.streams.my.id/moji/ngising.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mr5QpD3T/ezgif-1-5b5ec93378.png",MOJI
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -105,11 +113,23 @@ https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ##https://vidio123.mikrofast.web.id/vidio/206/index.mpd
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mr5QpD3T/ezgif-1-5b5ec93378.png",MOJI
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5. (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://vidio.dopaminetv.my.id/vidio/206/index.mpd
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvH2YWxq/ezgif-648bdcd09d3daf.png",SIN PO TV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 ##https://vidio123.mikrofast.web.id/vidio/19046/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KvH2YWxq/ezgif-648bdcd09d3daf.png",SIN PO TV
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://vidio.dopaminetv.my.id/vidio/19046/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvH2YWxq/ezgif-648bdcd09d3daf.png",SIN PO TV
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
@@ -203,9 +223,11 @@ http://khano.nng.cloudns.us/live/m3u8/id/6cdb3402d11f58d.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8?app_type=web&userid=lite&chname=RTV
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nrPHX66g/ezgif-6-a457ded6d0.png",RCTI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
+http://qtv.my.id/vision/index.m3u8?id=1
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nrPHX66g/ezgif-6-a457ded6d0.png",RCTI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -245,9 +267,11 @@ https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
 https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=201
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9FXvjY3M/mnc-id-tv.png",MNCTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
+http://qtv.my.id/vision/index.m3u8?id=2
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9FXvjY3M/mnc-id-tv.png",MNCTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -278,9 +302,11 @@ https://dsgtq5sngxkde.cloudfront.net/mnctv/index.m3u8
 ##https://d2tjypxxy769fn.cloudfront.net/out/v1/52f468e951c14c6ba80d4d31c833fce6/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FH27kRmG/ezgif-623db7dff0860531.png",GTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
+http://qtv.my.id/vision/index.m3u8?id=3
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FH27kRmG/ezgif-623db7dff0860531.png",GTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -320,9 +346,11 @@ https://dsgtq5sngxkde.cloudfront.net/gtv/index.m3u8
 https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=202
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/630YHFpy/inews-id.png",INEWS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
+http://qtv.my.id/vision/index.m3u8?id=4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/630YHFpy/inews-id.png",INEWS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -563,7 +591,7 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nrHZgsfm/sportstars-id.png",SPORTSTARS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2SqYsRMX/sportstars-2-id.png",SPORTSTARS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -575,7 +603,7 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/in
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2SqYsRMX/sportstars-2-id.png",SPORTSTARS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hjnqQJjy/sportstars-3-id.png",SPORTSTARS 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -591,7 +619,7 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/in
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=114
-https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=114
+##https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=114
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hjnqQJjy/sportstars-3-id.png",SPORTSTARS 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -636,9 +664,14 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=114
 ##https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=115
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png",SOCCER CHANNEL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnS5Nl95tjkHp2Yy10i2XHw
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png",SOCCER CHANNEL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nL3znTV8/spotv.png",SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -664,7 +697,7 @@ https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/ind
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png",BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/bein1/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/bein1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEIN SPORTS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -673,10 +706,10 @@ https://dsgtq5sngxkde.cloudfront.net/bein1/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=123&type=license
 https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-2-qa.png",BEIN SPORTS 2
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEIN SPORTS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/bein2/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/bein2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png",BEIN SPORTS 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -688,7 +721,7 @@ https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/ind
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png",BEIN SPORTS 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/bein3/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/bein3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fLzrhYy5/bein-sports-4-qa.png",BEIN SPORTS 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -1381,14 +1414,31 @@ http://cms-ar.accesss.me:25461/live/Me37RYlfhw/717461472772/1345.ts
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png",BEIN SPORTS 1
+http://31.43.191.125:8080/restream/restream/841
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEIN SPORTS 2
+http://31.43.191.125:8080/restream/restream/842
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png",BEIN SPORTS 3
+http://31.43.191.125:8080/restream/restream/843
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fLzrhYy5/bein-sports-4-qa.png",BEIN SPORTS 4
+http://31.43.191.125:8080/restream/restream/844
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6qTb8wdf/bein-sports-5-qa.png",BEIN SPORTS 5
+http://31.43.191.125:8080/restream/restream/845
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9FZStZVf/bein-sports-6.png",BEIN SPORTS 6
+http://31.43.191.125:8080/restream/restream/846
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tbCD5j8/bein-sports-7-qa-png-(132-99).png",BEIN SPORTS 7
+http://31.43.191.125:8080/restream/restream/847
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rytYMxDj/bein-sports-8-qa-png-(132-99).png",BEIN SPORTS 8
+http://31.43.191.125:8080/restream/restream/132370
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RV5pFhfV/bein-sports-9-qa-png-(132-99).png",BEIN SPORTS 9
+http://31.43.191.125:8080/restream/restream/132371
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x8bGQvgk/bein-sports-xtra.png",BEIN SPORTS XTRA
 https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
@@ -5316,18 +5366,26 @@ http://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bcj3iscpd6/o
 
 ===========================================================================================================================
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-1-nz.png",SKY SPORT 1
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-2-nz.png",SKY SPORT 2
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-3-nz.png",SKY SPORT 3
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-4-nz.png",SKY SPORT 4
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-5-nz.png",SKY SPORT 5
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-6-nz.png",SKY SPORT 6
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-7-nz.png",SKY SPORT 7
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-8-nz.png",SKY SPORT 8
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-9-nz.png",SKY SPORT 9
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sky-sport-select-nz.png",SKY SPORT SELECT
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport1.png"",SKY SPORT 1
+http://31.43.191.125:8080/restream/restream/56471
 
-===========================================================================================================================
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport2.png"",SKY SPORT 2
+http://31.43.191.125:8080/restream/restream/56472
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport4.png"",SKY SPORT 4
+http://31.43.191.125:8080/restream/restream/56474
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport5.png"",SKY SPORT 5
+http://31.43.191.125:8080/restream/restream/146817
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport6.png"",SKY SPORT 6
+http://31.43.191.125:8080/restream/restream/56476
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport7.png"",SKY SPORT 7
+http://31.43.191.125:8080/restream/restream/56477
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport9.png"",SKY SPORT 9
+http://31.43.191.125:8080/restream/restream/56479
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png",BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -5353,15 +5411,29 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-===========================================================================================================================
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-cricket-501-au.png",FOX SPORTS 501
+http://31.43.191.125:8080/restream/restream/25029
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-cricket-us-au.png",FOX SPORTS 501
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-league-us-au.png",FOX SPORTS 502
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-sports-503-us-au.png",FOX SPORTS 503
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-footy-us-au.png",FOX SPORTS 504
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-sports-505-us-au.png",FOX SPORTS 505
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-sports-506-us-au.png",FOX SPORTS 506
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-sports-507-us-au.png",FOX SPORTS 507
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-league-502-au.png",FOX SPORTS 502
+http://31.43.191.125:8080/restream/restream/25030
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-503-au.png",FOX SPORTS 503
+http://31.43.191.125:8080/restream/restream/25031
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-footy-504-au.png",FOX SPORTS 504
+http://31.43.191.125:8080/restream/restream/25032
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-505-au.png",FOX SPORTS 505
+http://31.43.191.125:8080/restream/restream/25033
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-506-au.png",FOX SPORTS 506
+http://31.43.191.125:8080/restream/restream/25034
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-507-hd-au.png",FOX SPORTS 507
+http://31.43.191.125:8080/restream/restream/25035
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-news-au.png",FOX SPORTS NEWS
+http://31.43.191.125:8080/restream/restream/25036
 
 ===========================================================================================================================
 
@@ -5461,7 +5533,6 @@ http://stream.mcquack.net/143/index.m3u8
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/tvp.png",TVP
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/869
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rsH27GFc/ezgif-74b5f5daf304edc7.png",TVP 1
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/tvp1.png",TVP 1
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/1026
 
@@ -5501,7 +5572,6 @@ http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/1035
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/tvpseriale.png",TVP SERIALE
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/1036
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/V6wL07DB/tvp-sport-pl-png-(132-99).png",TVP SPORT
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/tvpsport.png",TVP SPORT
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/1030
 
@@ -6062,16 +6132,59 @@ https://tv.canal86.my.id/kilatlive/live/8a627da3-617d-4961-9f5a-0c97494f75db.m3u
 ##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_Sport_TV_3/tracks-v1a1/mono.ts.m3u8
 ##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_SPORT_TV_4/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png",SOCCER CHANNEL
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdnd.rkda.my.id/t/sYr0vorExyN7UWGwMpAJgw/1796223367/8bd64edd-457b-4b77-82d2-b9d716973b36.m3u8
+#EXTINF:-1 tvg-id="0708f61d-6c4e-462a-86f2-fc671370676c" tvg-name="ðŸ“… [09/12 15:30 WIB] Arema vs Malut United (Super League) â€” Indosiar" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/arema-isl.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [09/12 15:30 WIB] Arema vs Malut United (Super League) â€” Indosiar
+https://cdnb.rkda.my.id/t/tRfkxbMvJ09olVvL2Q8FXg/1796797477/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nrPHX66g/ezgif-6-a457ded6d0.png",RCTI
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://nontonlagi.rctiplus.id/abvia/jualan/manifest720.m3u8
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="9960e170-2eef-49d4-aeb2-13dadb31706b" tvg-name="ðŸ“… [09/12 19:00 WIB] Persebaya Surabaya vs Dewa United (Super League) â€” Indosiar" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persebaya.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [09/12 19:00 WIB] Persebaya Surabaya vs Dewa United (Super League) â€” Indosiar
+https://cdnb.rkda.my.id/t/wrJi_HW4wekjYJhbj6hBlA/1796797217/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="bf6a111c-d1d3-4f58-9edf-c8bb74822d99" tvg-name="ðŸ“… [10/12 02:00 WIB] Rayo Vallecano vs Deportivo AlavÃ©s (La Liga) â€” PREMIER SPORTS 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/rayo-vallecano-madrid.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [10/12 02:00 WIB] Rayo Vallecano vs Deportivo AlavÃ©s (La Liga) â€” PREMIER SPORTS 1
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="c40e7f0b-e17d-4d53-b3ba-b128e9063f6f" tvg-name="ðŸ“… [10/12 03:00 WIB] Arsenal vs Real Madrid (UEFA Champions League) â€” TNT Sports 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [10/12 03:00 WIB] Arsenal vs Real Madrid (UEFA Champions League) â€” TNT Sports 1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="c49654ec-7242-4ac7-9f26-738dbd266f1a" tvg-name="ðŸ“… [10/12 03:00 WIB] Liverpool vs Porto (UEFA Champions League) â€” TNT Sports 2" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/liverpool.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [10/12 03:00 WIB] Liverpool vs Porto (UEFA Champions League) â€” TNT Sports 2
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="b307687b-8bae-4f46-b273-2dd8a56954ce" tvg-name="ðŸ“… [10/12 19:00 WIB] Persijap vs Persita (Super League) â€” Indosiar" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persijap.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [10/12 19:00 WIB] Persijap vs Persita (Super League) â€” Indosiar
+https://cdna.rkda.my.id/t/Tvs7nnk4VSXcHaU1oUZqXg/1796796825/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="dfe253bd-3716-4531-9e12-c01ac56e504d" tvg-name="ðŸ“… [14/12 02:00 WIB] Crystal Palace vs Manchester United (Premier League) â€” TNT Sports 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/crystal-palace.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [14/12 02:00 WIB] Crystal Palace vs Manchester United (Premier League) â€” TNT Sports 1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="2a389326-ca87-4d5e-b865-258e052e6c0c" tvg-name="ðŸ“… [14/12 03:00 WIB] Real Madrid vs Osasuna (La Liga) â€” PREMIER SPORTS 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/real-madrid.png" group-title="ðŸ“… Upcoming - FOOTBALL",ðŸ“… [14/12 03:00 WIB] Real Madrid vs Osasuna (La Liga) â€” PREMIER SPORTS 1
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
 
 =================================================================================================================================
 
