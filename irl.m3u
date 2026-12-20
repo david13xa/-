@@ -110,7 +110,7 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
+##https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
 #EXT-X-VERSION:3
@@ -223,22 +223,15 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GmtPmfKR/ezgif-7a3f05b6eddb8b9c.png",CNN INDONESIA
 ##http://royaltv.world:25461/live/M8012/3422/139.ts
+http://naa8.xyz/live/GFSE65U/2581223/1247915.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GmtPmfKR/ezgif-7a3f05b6eddb8b9c.png",CNN INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
-https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist_w1188349826_b384000_sleng.m3u8
+##https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist_w1188349826_b384000_sleng.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hP8m4sjy/ezgif-260b8e78b71407b5.png",CNBC INDONESIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.cnbcindonesia.com/
-https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/hP8m4sjy/ezgif-260b8e78b71407b5.png",CNBC INDONESIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=131type=license
-##https://d3b0v7fggu5zwm.cloudfront.net/out/v1/e8d3f81aae4b46fbacf545140b86f2c4/index.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+##https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzxTt5C9/ezgif-7-56f3bf48d5.png",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -253,7 +246,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8?app_type=web&userid=lit
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
+##https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 http://qtv.my.id/vision/index.m3u8?id=1
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nrPHX66g/ezgif-6-a457ded6d0.png",RCTI
@@ -297,7 +290,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=201
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
+##https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 http://qtv.my.id/vision/index.m3u8?id=2
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9FXvjY3M/mnc-id-tv.png",MNCTV
@@ -332,7 +325,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
+##https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
 http://qtv.my.id/vision/index.m3u8?id=3
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FH27kRmG/ezgif-623db7dff0860531.png",GTV
@@ -376,7 +369,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=202
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
+##https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
 http://qtv.my.id/vision/index.m3u8?id=4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/630YHFpy/inews-id.png",INEWS
@@ -474,7 +467,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRH8VGCJ/tvri-id.png",TVRI NASIONAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lite&chname=TVRI
+##https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lite&chname=TVRI
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRH8VGCJ/tvri-id.png",TVRI NASIONAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -510,10 +503,9 @@ https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XJ8NCpft/jak-tv-id.png",JAK TV
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-##https://vidio123.mikrofast.web.id/vidio/5415/index.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/jaktv/512.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Fs1ScsDZ/ezgif-1-78f6f17e1e.png",BTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -540,53 +532,53 @@ https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 https://tvstreamcast.com/indonesiana.m3u8
 
 #EXTINF:-1 tvg-logo="https://lingkar.tv/assets/img/logo-square.png",LINGKAR TV
-https://lingkartv.my.id/hls/lingkartv.m3u8
+##https://lingkartv.my.id/hls/lingkartv.m3u8
 
 #EXTINF:-1 tvg-logo="https://carubantv.id/img/logo.png",CARUBAN TV
-https://stream.carubantv.id/hls/stream.m3u8
+##https://stream.carubantv.id/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://jogjatv.tv/wp-content/uploads/2015/08/LOGO-JOGJA-TV-NEW-pii-new1.png",JOGJA TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
+##https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7PJ0z5Fz/ezgif-36239b8be0c848a8.png",JITV
 ##http://103.255.15.222:1935/tv/jitv/chunklist.m3u8
 ##http://103.255.15.222:1935/tv/jitv_720p/chunklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XJvnJFVD/Logobantentv.png",BANTEN TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6pNwZFWR/BMSTV-2016.png",BMSTV
-https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://brtv.co.id/wp-content/uploads/2022/12/LOGO-BRTV-ORIGINAL-768x237.png",BRTV
-https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f1/Bungo_TV.png",BUNGO TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_KSTV_Kediri.png",KSTV
-https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvtabalong.com/wp-content/uploads/2025/02/logo-tv-tabalong.png",TV TABALONG
-https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
+##https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.tatv.co.id/wp-content/uploads/2023/04/logotatv.png",TATV
-https://tatv.siar.us/tatv/live.sdp/playlist.m3u8
+##https://tatv.siar.us/tatv/live.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L6JhvdF0/960px-Logo-Jawapos-TV.png",JAWAPOS TV
 http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Tw23DFcK/smtv-A0x-Nl-Nv4qr-Cbnagl.png",SMTV
-https://e.siar.us/live/smtv.m3u8
+##https://e.siar.us/live/smtv.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/a/a8/Logo_Madu_TV_2021.png",MADU TV
-https://re1.siar.us/madutv/hd720/playlist.m3u8
+##https://re1.siar.us/madutv/hd720/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BtWv5Q1L/ezgif-3e56c29f326bfeb0.png",DHOHO TV
 ##https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/28pKTP0g/bandung-tv-id.png",BANDUNG TV
-http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
+##http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0wVC0JR/hanacaraka-tv-id.png",HANACARAKA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -1532,6 +1524,7 @@ http://koreatv.dothome.co.kr/kbslife.php
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvxWmRBZ/kbs-story.png",KBS STORY
 http://koreatv.dothome.co.kr/kbsstory.php
+http://167.88.62.43:64005/0.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/F1txvjp2/kbs-world.png",KBS WORLD
 http://125.227.210.55:1025/VideoInput/play.ts
@@ -1541,8 +1534,7 @@ http://125.227.210.55:1025/VideoInput/play.ts
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/02vppghg/ezgif-161ae5c2ac85d51a.png",KBSN SPORTS
-http://124.222.153.240/kakaotv/get_channel.php?channel=kbs_n_sports
-##http://167.88.62.43:64005/0.ts
+##http://124.222.153.240/kakaotv/get_channel.php?channel=kbs_n_sports
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1370vgDS/ktv-kr.png",KTV
 https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
@@ -1962,6 +1954,12 @@ https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/
 =================================================================================================================================
 
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/rr/rtb-sukmaindera-bn.png",RTB SUKMAINDERA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-referrer=https://www.rtbgo.bn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist_b4096000_slENG.m3u8?id=2
+
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/rr/rtb-aneka-bn.png",RTB ANEKA
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/rr/rtb-go-live-bn.png",RTB GO LIVE
 
@@ -6104,24 +6102,6 @@ https://cdn2.invivo.bg/codehealth_test/index.fmp4.m3u8
 
 =================================================================================================================================
 
-#EXTINF:-1 tvg-logo="https://mirror-2.kilat-live.com/api-fe-enduser/public-fe-enduser/images/9d653c801b3b35b4b9e7569147e452a096a7eb383fbbb5493733778efefe15d9.png",KILAT LIVE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://kilat-live.com/
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/IT_SKY_SPORTS_MOTOGP_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/IT_SKY_SPORTS_F1_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_SKY_SPORTS_PREMIER_LEAGUE_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_SKY_SPORTS_FOOTBALL_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_SKY_SPORTS_ARENA_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_SKY_SPORTS_MIX_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/UK_SKY_CINEMA_TV/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_DAZN_1/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_DAZN_2/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_DAZN_3/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_NL_ESPN_1_FHD/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_Sport_TV_3/tracks-v1a1/mono.ts.m3u8
-##https://rr4---sn-8pxuuxa-on.livecdngoogle.vip/LIVE_PT_SPORT_TV_4/tracks-v1a1/mono.ts.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://mirror-2.kilat-live.com/api-fe-enduser/public-fe-enduser/images/4f14d56114ae7ba39cce484aeecf1578554efecc8bf12bfb2a50c023fc371e2d.jpg",NBA TV
 #EXTVLCOPT:http-referrer=https://kilat-live.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
@@ -6221,118 +6201,6 @@ https://tv.canal86.my.id/kilatlive/live/f327c4f5-d610-4de4-bc88-623b981d540c.m3u
 #EXTVLCOPT:http-referrer=https://kilat-live.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
 https://tv.canal86.my.id/kilatlive/live/dc1fea28-4e74-4583-9120-925fb80563ed.m3u8
-
-
-
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="61c67fb1-f13f-4e0b-8f2d-3a95c25e6f97" tvg-name="[18/12 19:00 WIB] Persita vs Persebaya Surabaya (Super League) Indosiar" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persita.png" group-title="Upcoming - FOOTBALL",[18/12 19:00 WIB] Persita vs Persebaya Surabaya (Super League) Indosiar
-https://cdna.rkda.my.id/t/K09jqF6_c1zvY4QSgEQr8A/1797607275/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="8c5ce9bd-4e92-45f9-8133-e8d2788949bc" tvg-name="[19/12 00:30 WIB] Frosinone vs Lazio (Serie A) Bein Sports 3 AU" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/italy/logos/frosinone-calcio.png" group-title="Upcoming - FOOTBALL",[19/12 00:30 WIB] Frosinone vs Lazio (Serie A) Bein Sports 3 AU
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="cde1abb5-2eea-4bd1-8a03-0ffa46744285" tvg-name="[19/12 02:30 WIB] Bayern MÃ¼nchen vs Werder Bremen (Bundesliga) Sky Sports Bundes 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/germany/logos/bayern-munchen.png" group-title="Upcoming - FOOTBALL",[19/12 02:30 WIB] Bayern MÃ¼nchen vs Werder Bremen (Bundesliga) Sky Sports Bundes 1
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="3cc22eba-824a-49c0-ab80-19dee0be3109" tvg-name="[19/12 02:45 WIB] Lecce vs Internazionale (Serie A) TNT Sports 3" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/italy/logos/lecce.png" group-title="Upcoming - FOOTBALL",[19/12 02:45 WIB] Lecce vs Internazionale (Serie A) TNT Sports 3
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="f3810a25-01a8-4a07-acf8-8f75bb877457" tvg-name="[19/12 19:30 WIB] Brentford vs Newcastle United (Premier League) TNT Sports 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/brentford.png" group-title="Upcoming - FOOTBALL",[19/12 19:30 WIB] Brentford vs Newcastle United (Premier League) TNT Sports 1
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cdngateway.rkda.my.id/license/54ffc481c310c9e7aae8c77beb86541db50dbc5a5b5567e1?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiI1NGZmYzQ4MWMzMTBjOWU3YWFlOGM3N2JlYjg2NTQxZGI1MGRiYzVhNWI1NTY3ZTEiLCJjaGFubmVsQ29kZSI6IkNILTEyMiIsInNvdXJjZVJldmlzaW9uIjo1Nywic2NvcGUiOiJMSUNFTlNFIiwiaXNzdWVkQXQiOjE3OTc1OTI1NDEsImV4cGlyZXNBdCI6MTc5NzU5MjYwMSwibm9uY2UiOiJmZjc1MDM1OGU3YmY2OTdkYTg0MDMyODViODNmYTk5MiIsInBsYXliYWNrQ29udGV4dCI6IlRWIn0.hyq8rCnAgfqsF7u5dPJMUDZ8MByLPPpZHl3DpYeV7mM|Content-Type=application/octet-stream|R{SSM}|
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="7260f966-ec22-4ca5-a28c-6d3eeb219d35" tvg-name="[19/12 20:00 WIB] Sevilla vs Racing Santander (La Liga) Bein Sports 1 ID" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/sevilla.png" group-title="Upcoming - FOOTBALL",[19/12 20:00 WIB] Sevilla vs Racing Santander (La Liga) Bein Sports 1 ID
-https://cdngateway.rkda.my.id/dash/54ffc481c310c9e7aae8c77beb86541db50dbc5a5b5567e1/manifest.mpd?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiI1NGZmYzQ4MWMzMTBjOWU3YWFlOGM3N2JlYjg2NTQxZGI1MGRiYzVhNWI1NTY3ZTEiLCJjaGFubmVsQ29kZSI6IkNILTEyMiIsInNvdXJjZVJldmlzaW9uIjo1Nywic2NvcGUiOiJEQVNIX01BTklGRVNUIiwiaXNzdWVkQXQiOjE3OTc1OTI1NDEsImV4cGlyZXNBdCI6MTc5NzU5MjYwMSwibm9uY2UiOiJlYzlmOGU4MmY3ZjJmZjhlYjg4NTAyYWUzNDA1MDdlMCIsInBsYXliYWNrQ29udGV4dCI6IlRWIn0.yanBTS84qU7EZhqyygIyJUOdq_MqBi8eHUGoFIxhftQ
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="563f892d-c2a6-4e65-afc1-09969e07095f" tvg-name="[19/12 21:00 WIB] Sassuolo vs Parma (Serie A) Bein Sports 3 AU" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/italy/logos/us-sassuolo-calcio.png" group-title="Upcoming - FOOTBALL",[19/12 21:00 WIB] Sassuolo vs Parma (Serie A) Bein Sports 3 AU
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="4cd1e372-a613-4818-90a5-8ce5dbb871ef" tvg-name="[19/12 21:30 WIB] Augsburg vs Paderborn (Bundesliga) Sky Sports Bundes 2" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/germany/logos/fc-augsburg.png" group-title="Upcoming - FOOTBALL",[19/12 21:30 WIB] Augsburg vs Paderborn (Bundesliga) Sky Sports Bundes 2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="892aef8f-41c1-4b09-8ee6-9ae6432adab0" tvg-name="[19/12 21:30 WIB] Bayer Leverkusen vs Eintracht Frankfurt (Bundesliga) Sky Sports Bundes 1" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/germany/logos/bayer-leverkusen.png" group-title="Upcoming - FOOTBALL",[19/12 21:30 WIB] Bayer Leverkusen vs Eintracht Frankfurt (Bundesliga) Sky Sports Bundes 1
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
-
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="11e280b8-739e-4228-8e9a-7c79d7ce646e" tvg-name="[19/12 21:30 WIB] Elversberg vs Hamburger SV (Bundesliga) Sky Sports Bundes 3" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/germany/logos/elversberg.png" group-title="Upcoming - FOOTBALL",[19/12 21:30 WIB] Elversberg vs Hamburger SV (Bundesliga) Sky Sports Bundes 3
-https://cdngateway.rkda.my.id/hls/1cc025ed279eb1403c9e3988e7f15fd84f4ab82a941d6cdf/master.m3u8?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiIxY2MwMjVlZDI3OWViMTQwM2M5ZTM5ODhlN2YxNWZkODRmNGFiODJhOTQxZDZjZGYiLCJjaGFubmVsQ29kZSI6InNreWJ1bmRlczMiLCJzb3VyY2VSZXZpc2lvbiI6Nywic2NvcGUiOiJITFNfTUFOSUZFU1QiLCJpc3N1ZWRBdCI6MTc5NzU5MjU0MSwiZXhwaXJlc0F0IjoxNzk3NTkyNjAxLCJub25jZSI6IjhhOTliZjlkZDI5Y2FlNGMyODgxZjJmNTA5YzZiNzAzIiwicGxheWJhY2tDb250ZXh0IjoiVFYifQ.OH-8DltE5A3FQFOVzzV7_8xJlaOYPEEqYLHORhq9BeA
-
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="73b1193f-9d48-4291-a12c-71bbfc033993" tvg-name="[19/12 21:30 WIB] Mainz 05 vs KÃ¶ln (Bundesliga) Sky Sports Bundes 4" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/germany/logos/1-fsv-mainz-05.png" group-title="Upcoming - FOOTBALL",[19/12 21:30 WIB] Mainz 05 vs KÃ¶ln (Bundesliga) Sky Sports Bundes 4
-https://cdngateway.rkda.my.id/hls/6a4876ba212d08a18ec1457ff5e4d7d7dcf3768bea16c541/master.m3u8?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiI2YTQ4NzZiYTIxMmQwOGExOGVjMTQ1N2ZmNWU0ZDdkN2RjZjM3NjhiZWExNmM1NDEiLCJjaGFubmVsQ29kZSI6InNreWJ1bmRlczQiLCJzb3VyY2VSZXZpc2lvbiI6Nywic2NvcGUiOiJITFNfTUFOSUZFU1QiLCJpc3N1ZWRBdCI6MTc5NzU5MjU0MSwiZXhwaXJlc0F0IjoxNzk3NTkyNjAxLCJub25jZSI6Ijg2MGFiNDBhMzQ4NWFkZjA4OWY4ZTg1NTUyMGRmNGNhIiwicGxheWJhY2tDb250ZXh0IjoiVFYifQ.V7GznxLfqrTiidPvRPAmrSFoVWi_4P20LZAvctXNpEo
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="3ccc3648-a7df-4acb-904f-4f515d787f90" tvg-name="[19/12 22:00 WIB] Manchester City vs Hull City (Premier League) SKY Sports Premier League" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-city.png" group-title="Upcoming - FOOTBALL",[19/12 22:00 WIB] Manchester City vs Hull City (Premier League) SKY Sports Premier League
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="a758ad1a-9437-40c3-b915-d1e086bd0bf8" tvg-name="[19/12 22:00 WIB] Leeds United vs Fulham (Premier League) Sky Sports Mix" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/leeds-united.png" group-title="Upcoming - FOOTBALL",[19/12 22:00 WIB] Leeds United vs Fulham (Premier League) Sky Sports Mix
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://cdngateway.rkda.my.id/license/e027734130213522f3a10c9cc7fbb9d82c9b27e43eaa5e5f?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiJlMDI3NzM0MTMwMjEzNTIyZjNhMTBjOWNjN2ZiYjlkODJjOWIyN2U0M2VhYTVlNWYiLCJjaGFubmVsQ29kZSI6IkNILTEyMiIsInNvdXJjZVJldmlzaW9uIjo1Nywic2NvcGUiOiJMSUNFTlNFIiwiaXNzdWVkQXQiOjE3OTc1OTI1NDEsImV4cGlyZXNBdCI6MTc5NzU5MjYwMSwibm9uY2UiOiI5YTM3OTdiOGY1YWZkYTQ3NjNiOTFhYjYxNjcyM2I3NCIsInBsYXliYWNrQ29udGV4dCI6IlRWIn0.eAm7K9SBn8GoYR76IcIrQGZzshSN4WgWh4qs4Luc7wI|Content-Type=application/octet-stream|R{SSM}|
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="20952ff4-30d0-479b-a081-f0f801233ecc" tvg-name="[19/12 22:15 WIB] Valencia vs Espanyol (La Liga) Bein Sports 1 ID" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/valencia.png" group-title="Upcoming - FOOTBALL",[19/12 22:15 WIB] Valencia vs Espanyol (La Liga) Bein Sports 1 ID
-https://cdngateway.rkda.my.id/dash/e027734130213522f3a10c9cc7fbb9d82c9b27e43eaa5e5f/manifest.mpd?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiJlMDI3NzM0MTMwMjEzNTIyZjNhMTBjOWNjN2ZiYjlkODJjOWIyN2U0M2VhYTVlNWYiLCJjaGFubmVsQ29kZSI6IkNILTEyMiIsInNvdXJjZVJldmlzaW9uIjo1Nywic2NvcGUiOiJEQVNIX01BTklGRVNUIiwiaXNzdWVkQXQiOjE3OTc1OTI1NDEsImV4cGlyZXNBdCI6MTc5NzU5MjYwMSwibm9uY2UiOiJmMmM2MWMzYzk1M2QyYjk2MDViMzdjYTE0NTFmOTA1ZSIsInBsYXliYWNrQ29udGV4dCI6IlRWIn0.jyatDPX5hPYRdkI3NC6rMKQmXH2xERn93pHNQN_UWys
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="4ff36582-6651-4ba2-b62d-f2058867b403" tvg-name="[20/12 00:30 WIB] Liverpool vs Tottenham Hotspur (Premier League) SKY Sports Premier League" tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/liverpool.png" group-title="Upcoming - FOOTBALL",[20/12 00:30 WIB] Liverpool vs Tottenham Hotspur (Premier League) SKY Sports Premier League
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-
-
-
 
 =================================================================================================================================
 
