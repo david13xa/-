@@ -222,8 +222,7 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
 ##https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/cnn.smil/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GmtPmfKR/ezgif-7a3f05b6eddb8b9c.png",CNN INDONESIA
-##http://royaltv.world:25461/live/M8012/3422/139.ts
-http://naa8.xyz/live/GFSE65U/2581223/1247915.ts
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnCKbXUFE_4q5ugcg5IIU2E
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GmtPmfKR/ezgif-7a3f05b6eddb8b9c.png",CNN INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
@@ -232,6 +231,9 @@ http://naa8.xyz/live/GFSE65U/2581223/1247915.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hP8m4sjy/ezgif-260b8e78b71407b5.png",CNBC INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 ##https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hP8m4sjy/ezgif-260b8e78b71407b5.png",CNBC INDONESIA
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcntxTo97o44QdHGpUEmu4OqU
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzxTt5C9/ezgif-7-56f3bf48d5.png",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -699,12 +701,18 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnS5Nl95tjkHp2Yy10i2XHw
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=119&type=license
 https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nL3znTV8/spotv.png",SPOTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4muPaK8MCp06doyZ8p77-cc
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PxcmKY7Q/spotv-2.png",SPOTV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=120&type=license
 https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PxcmKY7Q/spotv-2.png",SPOTV2
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnv_st8Rux5tuO0ZhD9Qqvho
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png",BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -772,9 +780,32 @@ https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/ind
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/cc/champions-fight-id.png",CHAMPIONS FIGHT
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/cc/champions-golf-1-id.png",CHAMPIONS GOLF 1
 #EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/cc/champions-golf-2-id.png",CHAMPIONS GOLF 2
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/vv/voli-tv-id.png",VOLI TV
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j2RLjmbC/voli-tv-id.png",VOLI TV
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnmlelztcgdwMLEZrcscWsjU
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Jz1PscVg/for-manchester-united-clown-show.png",PREMIER LEAGUE TV
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tgvmLq42/ezgif-8c873715e8a87292.png",ANTARA TV
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiycegCWkVY6gkSsNmjavkK7bOUyIIRTSFJrERGDpIwWlbrACpSbdx3ac-YNQyPNLTdoXMtQUqL7oFcEJqVHtgYyaayzaD9JhGZr6sI3Gj6bAf3gIGaCjSBoLwr6vxrILBKCTz74D8RBU9wfWLOjmuege1g5RaKalEi_QPPRyVdBjtr4IrSnAAx_Y2xons/s700/AGSBioskopAsia.png",AGS BIOSKOP ASIA
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnlamYgyGcbZQOH8hOqlgE-0
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZCkHav5IMX46ubjdLcmXhrBVsT4OTQ0BD49el2wBpNtiaXVd0ok4LfQb2j4xmAVbcTCoIxwHIEn-1v3zBwaVyxPW_fhIhFGkopvREzlaFjXcfO5dpFvUlYgssD38WaR_BWgPCkCfeQXigaDwoxBMJeVoTldD_696PZLAjeiqmB8G_me6TdFuZ4ikbQ4w/s700/AGSBioskopIndonesia.png",AGS BIOSKOP INDONESIA
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjT7Pleimq6kGu5u8wk5fKY
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9DCsUUV8rwizfYzD5vUv-bkOaTJUrcbD8Nl7dKCNRYwx31Gtf9VMdMhJAEHfRUKvOiHQDIwO5RIhikfnIRCx9YAIrYn0j7UtsIHqDTIYog9dkQWVv63sg9JMuzplrJjxUMYYCpw_hzN1o1uRPih51uTu9sbaZocjWxOI66AE75VUu1arRb36EvHHlRkI/s700/AGSBioskopAdventure.png",AGS BIOSKOP ADVENTURE
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnoAJsa-p_DbXtk1QFyEm5Sw
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiakU2e7dBPaIzCDFYIxr25mZNBo-M_sVkvbr8yrHFJ64MD0LwTMB326ZUtw2CJYHftvOgHpQth_AvxQ9LHBwNxL1UtvLJsV3xbqq6NbHyX8GbPPNKNnZCBSir8YEe856QwAkvb3tRKLM0LsVZn7M7-liwdSFoQNYdRTLI6DP6Ls1NzRyjVkLPhWgzRqE0/s700/AGSBioskopActions.png",AGS BIOSKOP ACTIONS
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnrGwgMAONzS0eHXry7a8Hdk
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY_oX4CmWEyYgcm-Y_ESaEommWyWh58MyCaSTtsNDUiK8Tdz3yfRP79Pk8yuGlVs8QgAvIXs639ed5IE-EvP_zGLKoh0sHL-tK_ZRqllxrK8OSKgUp60CMiMUTcGLY8E693X502zxe7mk0218APfQwLVvcfAd0h68kWXIdc3DdRGq7jvWUpKaEXSHLRnw/s700/AGSBioskopPremiere.png",AGS BIOSKOP PREMIERE
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnm5ohnnORw-N1qSHTa6RYZ0
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrjfvZ0uL3HZHrV4xpftTsU7zCEcNIjDtJd4dzKMAPZov1iGOxXbq6R1w1hBmIYSjQFpYwrzJ7jiTiD92_sZxRA9NSnRK2d8YlbGOD7lvOdodUX_0pSGgZpVvgxGpTNR9NEwt4hsIhqEE-sjc8Xp-FqIDosZwtXVIPomVWmilMi9qvRpTKU8zpY6IXLr0/s700/AGSBioskopAnimation.png",AGS BIOSKOP ANIMATION
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnln9WV9nZwdgRzA_d6wvmJ0
+
+
 
 =================================================================================================================================
 
@@ -1541,6 +1572,10 @@ https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mrSM1tVT/jtbc-kr.png",JTBC
 http://124.222.153.240/kakaotv/get_channel.php?channel=jtbc
+https://backup.760515.xyz/playlist/JTBC-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MHkjQVm7/jtbc-kr-2.png",JTBC 2
+https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PqBsfvK6/ezgif-1f64753dfd90e901.png",JTBC SPORTS
 ##http://125.227.210.55:3066/VideoInput/play.ts
@@ -1549,6 +1584,7 @@ http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A2
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QCGMBTJ8/m-net-kr.png",MNET
 http://167.88.62.43:64015/0.ts
+https://backup.760515.xyz/playlist/Mnet-playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NMSny2bn/ocn.png",OCN
 ##http://124.222.153.240/kakaotv/get_channel.php?channel=ocn#.m3u
@@ -1579,6 +1615,7 @@ http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_golf
 ##http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 ##http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 http://124.222.153.240/kakaotv/get_channel.php?channel=mbc
+https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bwgFxB3D/mbc-every-1.png",MBC EVERY1
 https://amg01923-amg01923c84-amgplt0187.playout.now3.amagi.tv/playlist/amg01923-amg01923c84-amgplt0187/playlist.m3u8
@@ -1691,6 +1728,7 @@ https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/s2c3cD7W/animax-jp.png",ANIMAX
 http://167.88.62.43:64001/0.ts
 ##http://50.7.233.114:8278/Animax/playlist.m3u8
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkrSyv3pmMY4wNqDQUtIwPE
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/s2c3cD7W/animax-jp.png",ANIMAX NA
 https://animax.live/hls/stream.m3u8
@@ -1701,10 +1739,13 @@ https://animax.live/hls/stream.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLWpvjkM/ezgif-3f19faaad813c884.png",SPOTV NOW
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0ymbCgmj/ezgif-6a08694ce8feec.png",ANIPLUS
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkcRYRSrn1HERlZm92roO18/m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zDW8tjCr/k-plus-kr.png",K+
 ##http://50.7.233.114:8278/Kplus/playlist.m3u8
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnk6Vi3RTqKXKD8q09K5gewg
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/dV5Y349G/ezgif-2cf4aa559688f23e.png",CINEMAWORLD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -1953,7 +1994,7 @@ https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/
 
 =================================================================================================================================
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/rr/rtb-sukmaindera-bn.png",RTB SUKMAINDERA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GmkD8Gbd/rtb-sukmaindera-bn.png",RTB SUKMAINDERA
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-referrer=https://www.rtbgo.bn/
@@ -3597,6 +3638,9 @@ http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"DGTM+5eOc5C9MzRAdUkq7A","kid":"U7JvkErgOiC1ZHfPucXcog"}],"type":"temporary"}
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dmax.smil/manifest.mpd 
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTCbw5Pm/ezgif-1-7ab72d15fa.png",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L4Y17Nfh/ezgif-2-1b576c2a7f.png",ANIMAL PLANET
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3765,6 +3809,7 @@ http://88.212.15.29/live/test_ngw/playlist.m3u8
 http://212.5.144.156:8080/disney/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jjdjTVhY/disney-xd-us.png",DISNEY XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CxgPRbnP/ezgif-89cd7becd405da3b.png",FUBO SPORTS NETWORK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -3774,10 +3819,17 @@ http://212.5.144.156:8080/disney/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd
 
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/bb/bbc-one-uk.png",BBC ONE
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/bb/bbc-two-uk.png",BBC TWO
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Hstnzft5/bbc-one-uk.png",BBC ONE
+http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fyfzH9Yz/bbc-two-uk.png",BBC TWO
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3RHXh9F6/ezgif-323e32604b96cc0b.png",BBC THREE
-#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/bb/bbc-four-uk.png",BBC FOUR
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Jz21dmHX/bbc-four-uk.png",BBC FOUR
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNDFFv6B/bbc-news-uk.png",BBC NEWS
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -3910,6 +3962,7 @@ https://tvsen6.aynaott.com/amc/index.m3u8
 https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vx4FkbHy/ezgif-1dedd04d24c822cf.png",XTREM SPORTS
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 
 #EXTINF:-1 tvg-logo="https://i0.wp.com/speedsport1.com/wp-content/uploads/2025/07/cropped-SS1-HORIZONTAL-REVERSE-RGB-NO-TAGLINE.png",SPEED SPORT 1
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
@@ -5598,11 +5651,23 @@ https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 =================================================================================================================================
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/K88c764w/sport-klub-rs-1.png",SPORT KLUB 1
+http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/551927.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wBt6ZDXh/sport-klub-rs-2.png",SPORT KLUB 2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7270/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hv0gTsB2/sport-klub-rs-3.png",SPORT KLUB 3
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7271/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nh0mvrVb/ezgif-7abb19d513d36d57.png",SPORT KLUB 4
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7272/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3wkj54P6/ezgif-75e131a68db3d7eb.png",SPORT KLUB 5
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7273/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2RvR2P2/ezgif-70222181a875ff65.png",SPORT KLUB 6
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7274/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jStKFyJR/ezgif-757177a4d71447de.png",SPORT KLUB 7
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QMvyRrnh/ezgif-7710278820efa274.png",SPORT KLUB 8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RhF1rmbN/ezgif-74f66a9cfd27059a.png",SPORT KLUB 9
@@ -5982,25 +6047,82 @@ http://141.94.193.53:80/Minimax/index.m3u8
 
 =================================================================================================================================
 
-#EXTINF:-1 tvg-logo="https",ARENA SPORTS 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
-https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
+#EXTINF:-1 tvg-logo="https",ARENA ESPORTS
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31597/index.m3u8
 
-#EXTINF:-1 tvg-logo="https",ARENA SPORTS PREMIUM 4
+#EXTINF:-1 tvg-logo="https",ARENA FIGHT
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31598/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA 1 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31599/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA M2 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31600/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA 3 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31601/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA 4 PREMIUM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
 https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=browsernull-cdn.sam.net
 
-#EXTINF:-1 tvg-logo="https",ARENA SPORTS PREMIUM 5
+#EXTINF:-1 tvg-logo="https",ARENA 5 PREMIUM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
 https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=browsernull-cdn.sam.net
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 1
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7263/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/2550/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7329/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31602/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7264/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7330/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 3
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7265/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7331/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31603/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 4
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7266/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7332/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31605/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 5
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7267/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7333/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31606/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 6
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7268/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7334/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31607/index.m3u8
+
+#EXTINF:-1 tvg-logo="hhhh",ARENA SPORT 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
+
+#EXTINF:-1 tvg-logo="hhhh",ARENA SPORTS 7
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31608/index.m3u8
+
+#EXTINF:-1 tvg-logo="hhhh",ARENA SPORTS 8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31609/index.m3u8
+
+#EXTINF:-1 tvg-logo="hhhh",ARENA SPORT 9
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31610/index.m3u8
+
+#EXTINF:-1 tvg-logo="https",ARENA SPORT 1x2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31611/index.m3u8
 
 =================================================================================================================================
 
@@ -6023,6 +6145,7 @@ https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1zXSBWFD/ezgif-77e85cc1a820b6f4.png",FILMBOX+ EMOTION
+http://naa8.xyz/live/GFSE65U/2581223/1502805.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CK328Jsd/ezgif-73b9a6f6f9577c7c.png",FILMBOX+ HITS
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
